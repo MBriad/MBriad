@@ -1,51 +1,50 @@
 <!-- MBriad's GitHub profile README. Rendered at https://github.com/MBriad -->
 
-<img align="right" width="110" src="assets/greet.png" alt="greeting">
-
-<h1 align="center">Hello! 🌤️</h1>
-
-<p align="center">
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <!-- light mode -->
-    <img src="https://github-stats-extended.vercel.app/api?username=MBriad&show_icons=true&theme=transparent&hide_border=true&title_color=0969DA&icon_color=58A6FF&text_color=57606A#gh-light-mode-only" alt="GitHub stats (light)">
-    <!-- dark mode -->
-    <img src="https://github-stats-extended.vercel.app/api?username=MBriad&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=79C0FF&text_color=8B949E#gh-dark-mode-only" alt="GitHub stats (dark)">
-  </a>
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <!-- light mode -->
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MBriad&layout=compact&langs_count=4&theme=transparent&hide_border=true&title_color=0969DA&text_color=57606A#gh-light-mode-only" alt="Top languages (light)">
-    <!-- dark mode -->
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MBriad&layout=compact&langs_count=4&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E#gh-dark-mode-only" alt="Top languages (dark)">
-  </a>
-</p>
-
-<p align="center">
-  <img src="assets/badges/matlab.svg" alt="MATLAB" height="30">
-  <img src="assets/badges/python.svg" alt="Python" height="30">
-</p>
+<table width="100%">
+  <tr>
+    <td valign="middle">
+      <h1>Hello, I'm Redol 🌤️</h1>
+      <p>关注图像生成工作流、交互式阅读工具、Web 与嵌入式开发。</p>
+      <p>
+        <img src="assets/badges/python.svg" alt="Python" height="28">
+        <img src="assets/badges/matlab.svg" alt="MATLAB" height="28">
+      </p>
+      <p>
+        <a href="https://redol.top">🌐 redol.top</a>
+      </p>
+    </td>
+    <td width="140" align="center" valign="middle">
+      <img src="assets/greet.png" alt="greeting" width="116">
+    </td>
+  </tr>
+</table>
 
 ## 🌱 Featured Projects
 
-<!-- How to feature your real projects:
-     Option A: replace the placeholder rows below with your repo names and one-line descriptions.
-     Option B (styled cards): uncomment these and replace YOUR_REPO:
-
-  <a href="https://github.com/MBriad">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=MBriad&repo=YOUR_REPO&theme=transparent&hide_border=true&title_color=0969DA&icon_color=58A6FF&text_color=57606A#gh-light-mode-only" alt="project card (light)">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=MBriad&repo=YOUR_REPO&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=79C0FF&text_color=8B949E#gh-dark-mode-only" alt="project card (dark)">
-  </a>
--->
-
-| | Project | About |
+| Project | Stack | About |
 |---|---|---|
-| 🌼 | **Your Project** <!-- TODO: repo name --> | One-line description of the project. <!-- TODO: description --> |
-| 🍃 | **Your Project** <!-- TODO: repo name --> | One-line description of the project. <!-- TODO: description --> |
-| ☁️ | **Your Project** <!-- TODO: repo name --> | One-line description of the project. <!-- TODO: description --> |
+| [**VibeImage**](https://github.com/MBriad/VibeImage) | Python | Anima、Krea 2、MOSS 与 LoRA 的无头批量创作工程库 |
+| [**book-framework**](https://github.com/MBriad/book-framework) | JavaScript | 「书 → 交互式 HTML」可复用框架与复习站（[在线访问](https://mbriad.github.io/book-framework/)） |
+| [**Website**](https://github.com/MBriad/Website) | JavaScript | 个人网站与全栈练习项目 |
+| [**car_team_final**](https://github.com/MBriad/car_team_final) | C | 智能小车团队项目（嵌入式开发） |
+| [**yolo**](https://github.com/MBriad/yolo) | Python | PC 端 YOLO 目标检测学习与实践 |
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="assets/happy.png" alt="happy" width="90">
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img src="https://github-stats-extended.vercel.app/api?username=MBriad&show_icons=true&theme=transparent&hide_border=true&title_color=0969DA&icon_color=58A6FF&text_color=57606A#gh-light-mode-only" alt="GitHub stats (light)" height="150">
+    <img src="https://github-stats-extended.vercel.app/api?username=MBriad&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=79C0FF&text_color=8B949E#gh-dark-mode-only" alt="GitHub stats (dark)" height="150">
+  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MBriad&layout=compact&langs_count=4&theme=transparent&hide_border=true&title_color=0969DA&text_color=57606A#gh-light-mode-only" alt="Top languages (light)" height="150">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MBriad&layout=compact&langs_count=4&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E#gh-dark-mode-only" alt="Top languages (dark)" height="150">
+  </a>
 </p>
 
+---
+
 <p align="center">
-  <a href="https://redol.top">🌐 redol.top</a> &nbsp;·&nbsp; 🌱 ☁️ 🍃
+  <img src="assets/happy.png" alt="happy" width="64"><br>
+  <sub>Thanks for visiting · <a href="https://redol.top">redol.top</a></sub>
 </p>
